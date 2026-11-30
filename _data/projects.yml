@@ -1,8 +1,9 @@
 -
   name: MOLECULAR BASIS OF RARE METABOLIC DISEASES
   description: >
-    Many metabolic enzymes performing essential cellular roles function as homo-oligomeric assemblies, or in concert with other partner proteins in the cell. Therefore studying enzymes in the context of their higher order complexes is key to understanding functions.
-    We adopt novel approaches in recombinant co-expression and endogenous isolation of metabolic complexes, for structural, biochemical and biophysical characterisation.
+    Rare metabolic disorders frequently arise from mutations that alter protein structure, enzyme activity and metabolic regulation. We investigate how disease-associated variants perturb molecular mechanisms and cellular pathways, with the goal of uncovering therapeutic opportunities.
+
+    By combining structural biology, enzymology and biophysics we define disease mechanisms at atomic resolution and reveal how dysfunction emerges at the molecular level.
   image: /img/SDAUF.png
   url:
 -
