@@ -1,5 +1,17 @@
 -
   type: journal
+  title: Structural insights into cobalamin loading and reactivation of human methionine synthase
+  authors: Ferreira DSM, McLennan K, Diamond C, Vollmar M, Kiyani W, Froese DS, Kopec J, Bailey HJ, Chalk R, Baslé A, Elkins JM, Coker JA, Yue WW, McCorvie TJ
+  journal: Nat Commun
+  volume: 17(1) 
+  pages: 6315
+  year: 2026
+  month: 
+  pdf: https://www.nature.com/articles/s41467-026-72899-3
+  url: 
+
+-
+  type: journal
   title: Dynamic inter-domain transformations mediate the allosteric regulation of human 5, 10-methylenetetrahydrofolate reductase
   authors: Blomgren LKM, Huber M, Mackinnon SR, Bürer C, Baslé A, Yue WW, Froese DS, McCorvie TJ 
   journal: Nat Commun 
@@ -46,18 +58,6 @@
   pdf: https://pubs.acs.org/doi/pdf/10.1021/acschembio.0c00498
   url:
   
--
-  type: journal
-  title: Human aminolevulinate synthase structure reveals a eukaryotic-specific autoinhibitory loop regulating substrate binding and product release
-  authors: Bailey HJ, Bezerra GA, Marcero JR, Padhi S, Foster WR, Rembeza E, Roy A, Bishop DF, Desnick RJ, Bulusu G, Dailey HA Jr, Yue WW
-  journal: Nat Commun
-  volume: 11(1) 
-  pages: 2813
-  year: 2020
-  month: 
-  pdf: https://www.nature.com/articles/s41467-020-16586-x.pdf
-  url: 
-
 -
   type: journal
   title: Structure of the human frataxin-bound iron-sulfur cluster assembly complex provides insight into its activation mechanism
