@@ -148,7 +148,7 @@ It is threatened by habitat loss.
     </div>
 
     {% for project in site.data.projects %}
-      <div class="row">
+      <div class="row" id="{{ project.anchor }}">
         <div class="col-xs-4
                     col-sm-3
                     col-md-3
@@ -177,6 +177,9 @@ It is threatened by habitat loss.
           </p>
 
           {{ project.description | markdownify }}
+          {% if project.tag %}
+            <p><a class="tag" href="#publications">{{ project.tag }}</a></p>
+          {% endif %}
         </div>
       </div>
     {% endfor %}
@@ -197,6 +200,10 @@ It is threatened by habitat loss.
               </a>
             </b>
             <br>
+            {% if publication.takeaway %}
+              <span class="takeaway">{{ publication.takeaway }}</span>
+              <br>
+            {% endif %}
             {{ publication.authors | replace: 'Yue WW', '<b>Yue WW</b>' }}
             <br>
             {% case publication.type %}
@@ -217,6 +224,16 @@ It is threatened by habitat loss.
                 {{ publication.issue }},
                 {{ publication.pages }}
             {% endcase %}
+            {% if publication.tags %}
+              <br>
+              {% for tag in publication.tags %}
+                {% case tag %}
+                  {% when 'mechanisms' %}<a class="tag" href="#mechanisms">Disease mechanisms</a>
+                  {% when 'regulation' %}<a class="tag" href="#regulation">Assemblies &amp; regulation</a>
+                  {% when 'therapeutics' %}<a class="tag" href="#therapeutics">Therapeutic discovery</a>
+                {% endcase %}
+              {% endfor %}
+            {% endif %}
           </p>
         {% endfor %}
       </section>
