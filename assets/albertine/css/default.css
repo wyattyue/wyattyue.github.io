@@ -89,3 +89,23 @@ header nav {
   .intro-band a:hover {
     color:#ffd98a;
   }
+
+/*******************
+ * PUBLICATIONS
+ *******************/
+.takeaway {
+  display:inline-block;
+  margin:2px 0 4px;
+  padding-left:10px;
+  border-left:3px solid #ff5722;
+}
+section a.tag,
+section a.tag:hover {
+  display:inline-block;
+  margin:6px 6px 0 0;
+  padding:2px 10px;
+  border-radius:12px;
+  background-color:#e8f1f9;
+  color:#12355b;
+  font-size:13px;
+}
