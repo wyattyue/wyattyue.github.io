@@ -44,7 +44,8 @@ It is threatened by habitat loss.
   <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
   <script src="//netdna.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
 </head>
-<body class="intro-screen">
+<body>
+  <div class="intro-band">
 
   <!-- ==================== -->
   <!-- HEADER -->
@@ -59,6 +60,12 @@ It is threatened by habitat loss.
           <h2>
             {{ site.data.personal.label }}
           </h2>
+          <nav>
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+            <a href="#funding">Funding</a>
+            <a href="#contact">Contact</a>
+          </nav>
         </div>
         <div class="col-xs-3 col-lg-3">
           <img src="{{ site.baseurl }}{{ site.data.personal.picture }}" 
@@ -92,7 +99,7 @@ It is threatened by habitat loss.
         </div>
         
       </section>
-      <section class="col-md-offset-1 col-md-3">
+      <section class="col-md-offset-1 col-md-3" id="contact">
         <h3>Contact</h3>
         <p>
           {{ site.data.personal.email | replace:'@',' <small>[at]</small> ' | replace:'.',' <small>[dot]</small> ' }}
@@ -109,7 +116,7 @@ It is threatened by habitat loss.
           {% for profile in site.data.personal.profiles %}
             
             {% if profile.network == 'Group page' %}
-              <i class="fa fa-google"></i>
+              <i class="fa fa-users"></i>
             {% elsif profile.network == 'LinkedIn' %}
               <i class="fa fa-linkedin-square"></i>
             {% elsif profile.network == 'Twitter' %}
@@ -127,6 +134,8 @@ It is threatened by habitat loss.
     </div>
   </div>
 
+  </div><!-- /intro-band -->
+
   {% if site.data.projects.size > 0 %}
   <!-- ==================== -->
   <!-- PROJECTS -->
@@ -134,7 +143,7 @@ It is threatened by habitat loss.
   <section class="container">
     <div class="row">
       <div class="col-md-9">
-        <h3>Research</h3>
+        <h3 id="research">Research</h3>
       </div>
     </div>
 
@@ -178,7 +187,7 @@ It is threatened by habitat loss.
   <div class="container">
     <div class="row">
       <section class="col-md-9">
-        <h3>Selected publications</h3>
+        <h3 id="publications">Selected publications</h3>
 
         {% for publication in site.data.publications %}
           <p>
@@ -187,11 +196,8 @@ It is threatened by habitat loss.
                 {{ publication.title }}
               </a>
             </b>
-            <small>
-              {{ publication.year }}
-            </small>
             <br>
-            {{ publication.authors }}
+            {{ publication.authors | replace: 'Yue WW', '<b>Yue WW</b>' }}
             <br>
             {% case publication.type %}
               {% when 'conference' %}
@@ -204,6 +210,7 @@ It is threatened by habitat loss.
 				{{ publication.volume }},
 				</b>
                 {{ publication.pages }}
+                ({{ publication.year }})
               {% when 'magazine' %}
                 {{ publication.magazine }},
                 {{ publication.volume }},
@@ -224,7 +231,7 @@ It is threatened by habitat loss.
   <section class="container">
     <div class="row">
       <div class="col-md-9">
-        <h3>Funding</h3>
+        <h3 id="funding">Funding</h3>
       </div>
     </div>
 
@@ -275,17 +282,5 @@ It is threatened by habitat loss.
   <!-- ==================== -->
   <!-- JAVASCRIPTS -->
   <!-- ==================== -->
-  <script src="//cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.4/waypoints.min.js"></script>
-  <script>
-    $(document).ready(function () {
-      $('#section-about').waypoint(function (direction) {
-        if (direction === 'down') {
-          $('body').removeClass('intro-screen');
-        } else {
-          $('body').addClass('intro-screen');
-        }
-      });
-    });
-  </script>
 </body>
 </html>
