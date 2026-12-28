@@ -7,7 +7,6 @@ body {
           box-sizing:border-box;
   font-family:'Roboto', 'Arial', sans-serif;
   font-size:16px;
-  padding-top:176px;
   background-color:#fff;
 }
 
@@ -15,13 +14,7 @@ body {
  * HEADER
  *******************/
 header {
-  position:fixed;
-  z-index:100;
-  top:0;
-  left:0;
-  right:0;
-  padding:32px 0;
-  background-color:#fff;
+  padding:24px 0 0;
 }
   header h1 {
     margin:0;
@@ -69,29 +62,30 @@ section {
   }
 
 /*******************
- * INTRO SCREEN
+ * NAVIGATION
  *******************/
-.intro-screen,
-.intro-screen header {
-  background-color:#12355b;
-  color:#fff;
+header nav {
+  margin-top:8px;
 }
-  .intro-screen h1,
-  .intro-screen h2,
-  .intro-screen h3 {
-    color:#fff;
-  }
-  .intro-screen a,
-  .intro-screen a:hover {
-    color:#ffd98a;
+  header nav a {
+    display:inline-block;
+    margin-right:16px;
+    padding:4px 0;
   }
 
 /*******************
- * TRANSITIONS
+ * INTRO BAND
  *******************/
-body,
-header {
-  -webkit-transition:background-color 2s;
-     -moz-transition:background-color 2s;
-          transition:background-color 2s;
+.intro-band {
+  background-color:#12355b;
+  color:#fff;
 }
+  .intro-band h1,
+  .intro-band h2,
+  .intro-band h3 {
+    color:#fff;
+  }
+  .intro-band a,
+  .intro-band a:hover {
+    color:#ffd98a;
+  }
