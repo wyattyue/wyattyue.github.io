@@ -1,6 +1,8 @@
 -
   type: journal
   title: Structural insights into cobalamin loading and reactivation of human methionine synthase
+  takeaway: "Cryo-EM structures show how human methionine synthase changes shape as it binds vitamin B12 and is activated."
+  tags: [mechanisms, regulation]
   authors: Ferreira DSM, McLennan K, Diamond C, Vollmar M, Kiyani W, Froese DS, Kopec J, Bailey HJ, Chalk R, Baslé A, Elkins JM, Coker JA, Yue WW, McCorvie TJ
   journal: Nat Commun
   volume: 17(1) 
@@ -13,6 +15,8 @@
 -
   type: journal
   title: Dynamic inter-domain transformations mediate the allosteric regulation of human 5,10-methylenetetrahydrofolate reductase
+  takeaway: "Explains how the methyl donor SAM switches off MTHFR through a long-range structural rearrangement."
+  tags: [regulation]
   authors: Blomgren LKM, Huber M, Mackinnon SR, Bürer C, Baslé A, Yue WW, Froese DS, McCorvie TJ 
   journal: Nat Commun 
   volume: 15 
@@ -25,6 +29,8 @@
 -
   type: journal
   title: Architecture and regulation of filamentous human cystathionine beta-synthase
+  takeaway: "Human CBS forms filaments whose shape controls its activity, opening new ways to study CBS-associated disorders."
+  tags: [mechanisms, regulation]
   authors: McCorvie TJ, Adamoski D, Machado RAC, Tang J, Bailey HJ, Ferreira DSM, Strain-Damerell C, Baslé A, Ambrosio ALB, Dias SMG, Yue WW 
   journal: Nat Commun
   volume: 15 
@@ -37,6 +43,8 @@
 -
   type: journal
   title: Molecular basis for the regulation of human glycogen synthase by phosphorylation and glucose-6-phosphate
+  takeaway: "Shows how phosphorylation locks glycogen synthase off, and how glucose-6-phosphate helps release it."
+  tags: [regulation]
   authors: McCorvie TJ, Loria PM, Tu M, Han S, Shrestha L, Froese DS, Ferreira IM, Berg AP, Yue WW
   journal: Nat Struct Mol Biol 
   volume: 29  
@@ -49,6 +57,8 @@
 -    
   type: journal
   title: Fragment Screening Reveals Starting Points for Rational Design of Galactokinase 1 Inhibitors to Treat Classic Galactosemia
+  takeaway: "A newly found allosteric site yields early GALK1 inhibitors: a starting point for treating classic galactosemia."
+  tags: [therapeutics]
   authors: Mackinnon SR, Krojer T, Foster WR, Diaz-Saez L, Tang M, Huber KVM, von Delft F, Lai K, Brennan PE, Arruda Bezerra G, Yue WW
   journal: ACS Chem Biol
   volume: 16 
