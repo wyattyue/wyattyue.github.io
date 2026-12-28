@@ -1,17 +1,23 @@
 -
   name: MOLECULAR BASIS OF RARE METABOLIC DISEASES
+  anchor: mechanisms
+  tag: Disease mechanisms
   description: >
     Rare metabolic disorders arise from mutations that alter protein structure, activity and regulation. By combining structural biology, enzymology and biophysics, we investigate how disease-associated variants perturb molecular mechanisms and cellular pathways, with the goal of uncovering therapeutic opportunities.
   image: /img/SDAUF.png
   url:
 -
   name: ENZYME ASSEMBLIES AND METABOLIC REGULATION
+  anchor: regulation
+  tag: Assemblies & regulation
   description: >
     Many metabolic enzymes function as higher-order assemblies or interact with partner proteins to regulate activity. We study enzyme complexes using cryo-electron microscopy, X-ray crystallography and quantitative biochemistry to understand how cellular metabolism is controlled in health and disease.
   image: /img/diffract.jpg
   url:
 -
   name: STRUCTURE-GUIDED THERAPEUTIC DISCOVERY
+  anchor: therapeutics
+  tag: Therapeutic discovery
   description: >
     Structural biology provides a framework for developing new therapies for inherited metabolic disease. We use protein structures to identify druggable targets, support small-molecule discovery programmes and develop substrate reduction strategies aimed at correcting metabolic dysfunction.
   image: /img/SRT.png
