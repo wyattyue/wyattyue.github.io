@@ -63,6 +63,7 @@ It is threatened by habitat loss.
         <div class="col-xs-3 col-lg-3">
           <img src="{{ site.baseurl }}{{ site.data.personal.picture }}" 
                class="img-circle"
+               alt="{{ site.data.personal.name }}"
                style="margin-top:-6px;width:56px;border:2px solid rgba(255,255,255,0.75)">
         </div>
       </div>
@@ -77,7 +78,7 @@ It is threatened by habitat loss.
     <div class="row">
       <section class="col-md-8">
         {% if site.data.personal.intro.title %}
-          <h3 style="font-size:48px">
+          <h3 style="font-size:34px">
             {{ site.data.personal.intro.title }}
           </h3>
         {% else %}
@@ -107,7 +108,7 @@ It is threatened by habitat loss.
         <p>
           {% for profile in site.data.personal.profiles %}
             
-            {% if profile.network == 'GroupPage' %}
+            {% if profile.network == 'Group page' %}
               <i class="fa fa-google"></i>
             {% elsif profile.network == 'LinkedIn' %}
               <i class="fa fa-linkedin-square"></i>
@@ -126,11 +127,58 @@ It is threatened by habitat loss.
     </div>
   </div>
 
+  {% if site.data.projects.size > 0 %}
+  <!-- ==================== -->
+  <!-- PROJECTS -->
+  <!-- ==================== -->
+  <section class="container">
+    <div class="row">
+      <div class="col-md-9">
+        <h3>Research</h3>
+      </div>
+    </div>
+
+    {% for project in site.data.projects %}
+      <div class="row">
+        <div class="col-xs-4
+                    col-sm-3
+                    col-md-3
+                    col-lg-2">
+          <p>
+            <img src="{{ site.baseurl }}{{ project.image }}" 
+                 class="img-responsive img-thumbnail"
+                 alt="Illustration for {{ project.name | downcase }}"
+                 style="width:100%">
+          </p>
+        </div>
+        <div class="col-xs-12
+                    col-sm-9
+                    col-md-6
+                    col-lg-7">
+          <p>
+            <b>
+              {% if project.url %}
+                <a href="{{ project.url }}">
+                  {{ project.name }}
+                </a>
+              {% else %}
+                {{ project.name }}
+              {% endif %}
+            </b>
+          </p>
+
+          {{ project.description | markdownify }}
+        </div>
+      </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
   {% if site.data.publications.size > 0 %}
   <div class="container">
     <div class="row">
       <section class="col-md-9">
-        <h3>Publications</h3>
+        <h3>Selected publications</h3>
 
         {% for publication in site.data.publications %}
           <p>
@@ -167,52 +215,6 @@ It is threatened by habitat loss.
       </section>
     </div>
   </div>
-  {% endif %}
-
-  {% if site.data.projects.size > 0 %}
-  <!-- ==================== -->
-  <!-- PROJECTS -->
-  <!-- ==================== -->
-  <section class="container">
-    <div class="row">
-      <div class="col-md-9">
-        <h3>Research</h3>
-      </div>
-    </div>
-
-    {% for project in site.data.projects %}
-      <div class="row">
-        <div class="col-xs-4
-                    col-sm-3
-                    col-md-3
-                    col-lg-2">
-          <p>
-            <img src="{{ site.baseurl }}{{ project.image }}" 
-                 class="img-responsive img-thumbnail"
-                 style="width:100%">
-          </p>
-        </div>
-        <div class="col-xs-12
-                    col-sm-9
-                    col-md-6
-                    col-lg-7">
-          <p>
-            <b>
-              {% if project.url %}
-                <a href="{{ project.url }}">
-                  {{ project.name }}
-                </a>
-              {% else %}
-                {{ project.name }}
-              {% endif %}
-            </b>
-          </p>
-
-          {{ project.description | markdownify }}
-        </div>
-      </div>
-    {% endfor %}
-  </section>
   {% endif %}
 
   {% if site.data.presentations.size > 0 %}
@@ -263,7 +265,7 @@ It is threatened by habitat loss.
       </div>
       <div class="row">
         <div class="col-xs-12">          
-          Hosted with Github
+          Hosted with GitHub
           </a>
         </div>
       </div>
